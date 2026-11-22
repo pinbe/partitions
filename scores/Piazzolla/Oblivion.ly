@@ -3,7 +3,7 @@
 \header {
   title = "Oblivion"
   composer = "Ástor Piazzolla"
-  tagline = \markup{ \italic \small "Édition du 12/11/2026 par Benoît Pin"}
+  tagline = \markup{ \italic \small "Édition du 22/11/2026 par Benoît Pin"}
   %{
   sources :
   Guitar dell’ arte
@@ -135,7 +135,7 @@
   d,4. a'8 a4 d-0 |
 
   %22
-  r4. d,16-4 a d e-0 g8-4 ~ g16 f-1 _( e ) d-3 |
+  r4. d,16-4 a d e-0 g8-4 ~ g16 f-1 _( e ) d-4 |
   g,8\rest f-4 a2.-2 |
   c1-3 |
 
@@ -186,7 +186,7 @@
   g4 d'2.-4 ~ |
   b,4\rest g'8 d bes'2-3 |
   \override Fingering.direction = #DOWN
-  e,2.-1 f8-2 e |
+  e,2.-1 f8-2 e-1 |
 
   %32
   \tuplet 3/2 {d4 \once \override StrokeFinger.extra-offset = #'(0 . -0.5) cis-2  \RH 4 e} a,4-2 g |
