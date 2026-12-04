@@ -228,7 +228,7 @@
 
   %39
   gis1-1 |
-  b,4.\rest b8-3 f'4-4 e-4 |
+  b,4.\rest b8-3 f'4-4 e-3 |
   \override Fingering.direction = #DOWN
   e,1-2 |
 
